@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+     
+     
+   <!--  <bean id="s" class="com.day14.springCore.Student" init-method="init" destroy-method="destroy">
+     <property name="s1" value="101"></property>
+     </bean> 
+     
+     -->
+     
+     <bean id ="student01" class="com.day14.springCore.Student01" init-method="m1" destroy-method="m2">
+     <property name="name" value="Vaibhav"></property>
+     
+     </bean> 
+     </beans>

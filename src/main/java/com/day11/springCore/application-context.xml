@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+       <!-- 
+       <bean id="student01" class="com.day11.springCore.Student">
+       <property name="name" value="Vaibahv"></property>
+       <property name="id" value="101"></property>
+       <property name="address" value="Parambi"></property>
+       
+       </bean>
+       
+       <bean id="university" class="com.day11.springCore.University">
+       <property name="uname" value="DBATU"></property>
+       <property name="ucode" value="123"></property>
+       <property name="uAddress" value="Lonere"></property>
+       <property name="student" ref="student01"></property>
+       </bean>
+       
+        -->
+        <!-- Constructor injection -->
+        <bean id="student02" class="com.day11.springCore.Student">
+        <constructor-arg value="vaibhav"></constructor-arg>
+        <constructor-arg value="101"></constructor-arg>
+        <constructor-arg value="Parambi"></constructor-arg>
+        </bean>
+        
+        <bean id="university" class="com.day11.springCore.University">
+        <constructor-arg value="DBATU"></constructor-arg>
+        <constructor-arg value="123"></constructor-arg>
+        <constructor-arg value="Pune"></constructor-arg>
+        <constructor-arg ref="student02"></constructor-arg>
+        </bean>
+</beans>

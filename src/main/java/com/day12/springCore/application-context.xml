@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+       
+       <bean id="service" class="com.day12.springCore.NotificationService">
+       <property name="notificationTypeService">
+       <list>
+       		<value>Whatslite</value>
+       		<value>SMS</value>
+       		<value>Email</value>
+       </list>
+       </property>
+       
+       <property name="serviceRegions">
+       	<set>
+       	 	<value>INDIA</value>
+       	 	<value>UK</value>
+       	 	<value>USA</value>
+       	
+       	</set>
+       </property>
+       
+       <property name="notificationProvider">
+        		<map>
+        		   <entry key="WhatsApp" value="WhatsApp API"></entry>
+        		   <entry key="SMS" value="Twilio"></entry>
+        		   <entry key="Email" value="Email SMTP"></entry>
+        		</map>
+       </property>
+       
+       <property name="basicConfProperties">
+        <props>
+        			<prop key="whatapp">notification-enable=true</prop>
+        			<prop key="sms">3</prop>
+        			<prop key="Email">Draft</prop>
+        </props>
+         
+       </property>
+       
+       </bean>
+ </beans>
