@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+       
+       <!-- suppose you used byType and cannot change the bean id of each new bean it show some 
+       error :
+       how to solve this error take a separate bean id of each new record to print
+        -->
+       
+       <bean id="qualification1" class="com.day13.springCore.Qualification" autowire-candidate="false">
+       <property name="stream" value="Science"></property>
+       
+       <property name="subject">
+       <list>
+       		<value>Math</value>
+       		<value>Science</value>
+       		<value>Physics</value>
+       		<value>Chemistry</value>
+       </list>
+       </property>
+       
+       <property name="intermidiate" value="true"></property>
+       
+       </bean>
+       
+       
+       <bean id="qualification" class="com.day13.springCore.Qualification">
+        <property name="stream" value="AIEngineer"></property>
+        
+        <property name="subject">
+         <list>
+          	<value>Cloud</value>
+          	<value>DBMS</value>
+          	<value>DSA</value>
+          	<value>Probability</value>
+         </list>
+        
+        </property>
+        
+        <property name="intermidiate" value="true"></property>
+       
+       </bean>
+       
+       <bean id="student" class="com.day13.springCore.Student" autowire="byType">
+       <property name="name" value="vaibhav"></property>
+       <property name="id" value="101"></property>
+       <property name="address" value="Jalgaon"></property>
+       <property name="marks" value="85.44"></property>
+       </bean>
+       
+   </beans>

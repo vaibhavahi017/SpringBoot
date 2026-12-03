@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .metadata/
 .settings/
 .classpath
@@ -6,3 +7,12 @@ target/
 bin/
 *.class
 *.log
+=======
+target/
+.settings/
+.classpath
+.project
+*.class
+.idea/
+*.iml
+>>>>>>> 1b53b76473853868421c6ba10066f02a455f6331

@@ -1,0 +1,23 @@
+package com.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.servlet.ModelAndView;
+
+@Controller
+@RequestMapping("/spring")//it will act commom url for attached work bean and you cannot work with method level mapping its give 404 error first call class level url ex:/spring/mvcFlow
+public class MyDataController {
+	@RequestMapping("/mvcFlow")
+	public ModelAndView info() {
+		ModelAndView view = new ModelAndView();
+		view.setViewName("info");
+		return view;
+	}
+	@RequestMapping("/part") 
+	public String module() {
+		return "index";
+	}
+	
+
+}
+  
